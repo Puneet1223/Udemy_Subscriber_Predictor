@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+*.env
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Data & models
+*.xlsx
+*.h5
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
